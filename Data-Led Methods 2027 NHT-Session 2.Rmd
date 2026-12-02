@@ -1,5 +1,5 @@
 ---
-title: "CDCS2024NHT-teaching session2"
+title: "NHT session2"
 author: "Fang Yang"
 date: "2024-05-16"
 output: bookdown::pdf_document2
